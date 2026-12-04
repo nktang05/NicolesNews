@@ -26,3 +26,31 @@
 07:53:25  OK      CBC News (Health) - 20 stories via feed (2 new)
 07:53:25  Wrote 2197 stories to /home/runner/work/NicolesNews/NicolesNews/docs/index.html. 8 sources failed, 0 need a check.
 
+16:57:57  Fetching 25 sources, 6 at a time.
+16:58:21  FAILED  Global Health NOW - Couldn't reach the site (HTTP 403 - the site blocks automated readers)
+16:58:21  OK      Doctors Without Borders (Latest) - 7 stories via scrape (0 new)
+16:58:21  OK      WHO (News) - 40 stories via site data (2 new)
+16:58:21  OK      Reuters (Healthcare & pharma) - 30 of 100 stories match the keywords via feed (3 new)
+16:58:21  OK      Bloomberg (Health) - 16 of 120 stories match the keywords via feed (2 of 2 pages) (4 new)
+16:58:21  FAILED  The Guardian (International) - Couldn't reach the site (HTTP 403 - the site blocks automated readers)
+16:58:21  FAILED  The Guardian (Health) - Couldn't reach the site (HTTP 403 - the site blocks automated readers)
+16:58:21  FAILED  The Guardian (Global health) - Couldn't reach the site (HTTP 403 - the site blocks automated readers)
+16:58:21  FAILED  The Guardian (US healthcare) - Couldn't reach the site (HTTP 403 - the site blocks automated readers)
+16:58:21  OK      Los Angeles Times - 94 stories via feed (auto-detected) (21 new)
+16:58:21  OK      New York Times (Home page) - 21 stories via feed (18 new)
+16:58:21  OK      New York Times (Health) - 20 stories via feed (1 new)
+16:58:21  FAILED  California Dept. of Public Health - Couldn't reach the site (the secure connection failed)
+16:58:21  OK      BBC (Health) - 53 stories via scrape (1 new)
+16:58:21  OK      NPR (Health) - 26 stories via scrape (7 new)
+16:58:21  FAILED  NPR (Global health) - Couldn't reach the site (HTTP 403 - the site blocks automated readers)
+16:58:21  OK      Long Beach Post (Health search) - 10 stories via feed (auto-detected) (2 new)
+16:58:21  OK      CDC - 100 stories via feed (0 new)
+16:58:21  OK      CDC (MMWR) - 100 stories via feed (2 new)
+16:58:21  OK      CMS (Newsroom) - 10 stories via scrape (0 new)
+16:58:21  FAILED  FDA (Press releases) - Couldn't reach the site (HTTP 404)
+16:58:21  OK      KFF Health News - 10 stories via feed (2 new)
+16:58:21  OK      STAT - 20 stories via feed (11 new)
+16:58:21  OK      NACHC (News) - 10 stories via feed (auto-detected) (1 new)
+16:58:21  OK      CBC News (Health) - 20 stories via feed (2 new)
+16:58:21  Wrote 2177 stories to /home/runner/work/NicolesNews/NicolesNews/docs/index.html. 8 sources failed, 0 need a check.
+
