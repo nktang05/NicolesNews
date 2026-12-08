@@ -1102,6 +1102,12 @@ def main() -> None:
     if removed:
         say(f"Removed {removed} outdated entries from the archive.")
 
+    configured_sources = {s["name"] for s in sources}
+    removed_archive = sum(1 for a in archive.values() if a.get("source") not in configured_sources)
+    if removed_archive:
+        archive = {link: a for link, a in archive.items() if a.get("source") in configured_sources}
+        say(f"Removed {removed_archive} archived stories from sources no longer configured.")
+
     # ---- save: archive (keeping a backup of the previous one), robots.txt rules, source health, the page, the log
     cutoff = utc_iso(started - timedelta(days=int(SETTINGS["keepDays"])))
     articles = sorted((a for a in archive.values() if (a.get("firstSeen") or "") >= cutoff),

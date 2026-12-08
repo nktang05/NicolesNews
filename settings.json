@@ -1,5 +1,5 @@
 {
-  "autoUpdateMinutes": 60,
+  "autoUpdateMinutes": 30,
   "keepDays": 14,
   "parallel": 6,
   "politeSeconds": 1.5

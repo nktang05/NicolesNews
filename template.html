@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>News desk</title>
+<title>Nicole's News desk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -64,125 +64,11 @@ button { font: inherit; }
 
 /* ---------- site header ---------- */
 .site-header {
-  background: var(--navy-deep);
-  color: var(--ivory);
-  padding: 0.6rem 1.5rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: none;
-  border-bottom: 0;
-}
-.site-header .logo-link {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-}
-.site-header .logo-img {
-  height: 32px;
-  width: auto;
-  object-fit: contain;
-  position: relative;
-  top: 2px;
-}
-.site-header nav {
-  display: flex;
-  gap: 1.5rem;
-  flex-wrap: wrap;
-  align-items: center;
-}
-.site-header .nav-item {
-  position: relative;
-}
-.site-header .nav-item > a {
-  color: var(--ivory);
-  text-decoration: none;
-  font-size: 0.95rem;
-  transition: color 0.3s ease;
-  display: inline-block;
-  padding: 0.3rem 0;
-}
-.site-header .nav-item > a:hover,
-.site-header .nav-item > a:focus-visible {
-  color: var(--rosegold);
-}
-.site-header .dropdown-menu {
-  position: absolute;
-  top: calc(100% + 0.7rem);
-  left: 0;
-  min-width: 260px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.99), rgba(245,240,234,0.97));
-  border: 1px solid rgba(27,42,65,0.12);
-  border-radius: 12px;
-  box-shadow: 0 18px 32px rgba(13,23,34,0.18), 0 6px 12px rgba(13,23,34,0.08);
-  padding: 0.45rem 0;
-  display: flex;
-  flex-direction: column;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(-8px);
-  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
-  z-index: 200;
-  backdrop-filter: blur(4px);
-}
-.site-header .nav-item:hover .dropdown-menu,
-.site-header .nav-item:focus-within .dropdown-menu {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-.site-header .nav-item:last-child .dropdown-menu {
-  left: auto;
-  right: 0;
-}
-.site-header .dropdown-menu a {
-  color: var(--navy-deep);
-  text-decoration: none;
-  font-size: 0.82rem;
-  padding: 0.72rem 1rem;
-  white-space: normal;
-  border-left: 2px solid transparent;
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
-}
-.site-header .dropdown-menu a:hover,
-.site-header .dropdown-menu a:focus-visible {
-  background: linear-gradient(90deg, rgba(201,163,131,0.12), rgba(201,163,131,0.04));
-  border-left-color: var(--rosegold);
-  transform: translateX(2px);
-}
-@media (max-width: 700px) {
-  .site-header {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 1rem;
-  }
-  .site-header nav {
-    margin-top: 0.5rem;
-    gap: 1rem;
-  }
-  .site-header .dropdown-menu {
-    position: static;
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-    box-shadow: none;
-    border: 0;
-    padding-left: 0.5rem;
-    margin-top: 0.3rem;
-    background: transparent;
-    display: none;
-  }
-  .site-header .nav-item:hover .dropdown-menu,
-  .site-header .nav-item:focus-within .dropdown-menu {
-    display: flex;
-  }
+  display: none !important;
 }
 
 /* ---------- newsdesk header ---------- */
-.top { position: sticky; top: 52px; z-index: 5; background: var(--navy-deep); border-bottom: none; box-shadow: none; margin-top: -1px; }
+.top { position: sticky; top: 0; z-index: 5; background: var(--navy-deep); border-bottom: none; box-shadow: none; }
 .top-inner {
   max-width: 1240px; margin: 0 auto; padding: 14px 24px;
   display: flex; align-items: center; gap: 14px 18px; flex-wrap: wrap;
@@ -334,7 +220,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 @media (max-width: 820px) {
   .layout { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
   .top-inner { padding: 12px 16px; gap: 10px; }
-  .search { max-width: none; margin-left: 0; order: 3; flex-basis: 100%; }
+  .search { max-width: none; margin-left: 0, order: 3, flex-basis: 100%; }
   .filters-toggle { display: inline-block; margin-left: auto; }
   aside { position: static; max-height: none; display: none; border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
   aside.open { display: block; }
@@ -352,7 +238,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 </style>
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" style="display: none !important;">
     <a href="../index.html" class="logo-link">
       <img src="../img/logos/logo.png" alt="Nicole Tang Logo" class="logo-img">
     </a>
@@ -409,7 +295,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 
   <header class="top">
     <div class="top-inner">
-      <h1 class="brand">News desk</h1>
+      <h1 class="brand">Nicole's News desk</h1>
       <p class="updated" id="updated" role="status"></p>
       <button class="btn btn-primary" id="updateBtn" type="button">Update now</button>
       <button class="btn" id="digestBtn" type="button">Digest</button>
@@ -851,14 +737,14 @@ function digestText() {
 }
 
 // ---------- update button and automatic updates ----------
-// The page is rebuilt on GitHub every hour. "Update now" opens GitHub's "Run workflow" button.
+// The page is rebuilt on GitHub every 30 minutes. "Update now" opens GitHub's "Run workflow" button.
 const online = location.protocol.startsWith("http");
 let nextUpdate = DATA.generated && CONFIG.updateEveryMinutes
   ? new Date(Date.parse(DATA.generated) + CONFIG.updateEveryMinutes * 60000).toISOString() : null;
 function showUpdated() {
   if (!DATA.generated) return;
   const g = new Date(DATA.generated);
-  let text = `Updated ${g.toLocaleString(undefined, { weekday: "short", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })}`;
+  let text = `Updates every 30 minutes. Updated ${g.toLocaleString(undefined, { weekday: "short", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })}`;
   if (nextUpdate && Date.parse(nextUpdate) > Date.now()) {
     text += `. Next update around ${new Date(nextUpdate).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })}`;
   }
