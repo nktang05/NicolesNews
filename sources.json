@@ -21,5 +21,6 @@
   {"name": "KFF Health News", "url": "https://kffhealthnews.org/feed/", "genre": ["Health policy", "Health"], "region": "US"},
   {"name": "STAT", "url": "https://www.statnews.com/feed/", "genre": ["Health", "Health business & pharma", "Research"], "region": "US"},
   {"name": "NACHC", "section": "News", "url": "https://www.nachc.org/news/", "fallback": "https://www.nachc.org/feed/", "genre": ["Health centers", "Health policy"], "region": "US"},
-  {"name": "CBC News", "section": "Health", "url": "https://www.cbc.ca/webfeed/rss/rss-health", "genre": ["Health"], "region": "International"}
+  {"name": "CBC News", "section": "Health", "url": "https://www.cbc.ca/webfeed/rss/rss-health", "genre": ["Health"], "region": "International"},
+  {"name": "Global Health NOW", "url": "https://news.google.com/rss/search?q=site%3Aglobalhealthnow.org%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen", "genre": ["Global health"], "region": "International"}
 ]
